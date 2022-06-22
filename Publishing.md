@@ -60,7 +60,7 @@ In order to build with a correct version, which is not flagged as local set the 
 ## Publishing
 Now we need to configure the publishing settings.
 
-This is easy now.
+This is easy now. We just need to configure the `maven-publish` in our `build.gradle.kts`
 ```kts
 publishing {
     publications.create<MavenPublication>("maven") {
