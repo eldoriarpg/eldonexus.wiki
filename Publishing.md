@@ -40,6 +40,23 @@ publishData {
 }
 ```
 
+### Versioning
+Please use [semantic versioning](https://semver.org/) when publishing.
+
+Please to not append things like -SNAPSHOT or -DEV to your version. These will be added automatically by publishData if required.
+
+### Versioning on minecraft plugins
+If you publish dev builds you maybe want to include the commit hash in your version. This version can be provided by `publishData.getVersion(true)`.
+
+### Building locally
+The publish data detects if it is running in a github workflow. If it gets executed locally all builds will be marked as local builds.
+
+In order to build with a correct version, which is not flagged as local set the env variable PUBLIC_BUILD to true.
+
+```sh
+ PUBLIC_BUILD=true ./gradlew build
+```
+
 ## Publishing
 Now we need to configure the publishing settings.
 
