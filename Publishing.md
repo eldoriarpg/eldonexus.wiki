@@ -92,6 +92,8 @@ publishing {
 Add the credentials in your repository under "Settings -> Secrets -> Actions".
 The names need to be `NEXUS_USERNAME` and `NEXUS_PASSWORD` with their values.
 
+![](https://imgur.com/FeCfAUS.png)
+
 ### Adding a publish workflow
 Add this [file](https://github.com/eldoriarpg/eldonexus/blob/main/workflows/publish_gradle.yml) under .github/workflows/ in our repository.
 
