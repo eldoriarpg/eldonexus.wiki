@@ -26,7 +26,7 @@ plugins {
 
 ### Configuring
 
-Configure publishData in your build.gradle.kts
+Configure publishData in your `build.gradle.kts`
 ```kts
 // configure publish data
 publishData {
