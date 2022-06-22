@@ -16,7 +16,7 @@ pluginManagement{
     }
 }
 ```
-Import the plugin. Check the current version [here](https://github.com/RainbowDashLabs/publishdata)
+Import the plugin in `build.gradle.kts`. Check the current version [here](https://github.com/RainbowDashLabs/publishdata)
 ```
 plugins {
     id("de.chojo.publishdata") version "version"
