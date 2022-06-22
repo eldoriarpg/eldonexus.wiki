@@ -104,3 +104,23 @@ If your repository is part of an organization you can add the secrets as organiz
 
 The path is the same "Settings -> Secrets -> Actions".
 
+
+## Build Types
+PublishData depends on the git repository. It will not work outside a git repository. PublishData will detect the current branch and the current commit.
+
+### Stable builds
+A stable build will be published to `maven-releases` when pushing on the master or main branch.  
+Stable releases can not be overridden once published.  
+The version returned by `getVersion(true)` and `getVersion()` will be always only the current version like `1.0.0`.
+
+### Development builds
+A development build will be published to `maven-dev` when pushing on a branch named `dev` or any branch starting with `dev`.  
+Development releases can be overridden once published. The older version will be no longer available.  
+The version returned by `getVersion(true)` will be always current version suffixed with `DEV` and the commit hash like `1.0.0-DEV-48378d7`.  
+The version returned by `getVersion()` will be always current version suffixed with `DEV` like `1.0.0-DEV`.
+
+### Snapshot builds
+A snapshot build will be published to `maven-snapshots` when pushing on any other branch like `feature` branches.  
+Snapshot releases will be published to a snapshot repository containing all older snapshots.  
+The version returned by `getVersion(true)` will be always the current version suffixed with `SNAPSHOT` and the commit hash like `1.0.0-SNAPSHOT-48378d7`.  
+The version returned by `getVersion()` will be always current version suffixed with `SNAPSHOT` like `1.0.0-SNAPSHOT`.
