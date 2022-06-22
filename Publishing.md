@@ -73,7 +73,7 @@ publishing {
         maven {
             authentication {
                 credentials(PasswordCredentials::class) {
-                    // Those credentials need to be set under "Settings -> Secrets" in your repository
+                    // Those credentials need to be set under "Settings -> Secrets -> Actions" in your repository
                     username = System.getenv("NEXUS_USERNAME")
                     password = System.getenv("NEXUS_PASSWORD")
                 }
