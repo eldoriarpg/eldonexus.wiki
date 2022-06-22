@@ -5,7 +5,7 @@ In order to make publishing easier we use our own plugin called [publish data](h
 
 ### Importing
 
-Add the eldonexus as plugin repository in your settings.gradle.kts
+Add the eldonexus as plugin repository in your `settings.gradle.kts`
 
 ```kts
 pluginManagement{
